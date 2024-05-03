@@ -29,8 +29,28 @@
 
 问句删首尾空匹配: 聊天栏文本进入匹配时会先被删除首尾空处理, 例如聊天栏产生了消息: "     >>> [MVP++] 5i_XiaoShadiao进入了大厅！ <<<   ", 则传入时会被变成">>> [MVP++] 5i_XiaoShadiao进入了大厅！ <<<"
 
-
+过滤器: 当开启时, 若与聊天栏文本相匹配, 则该聊天栏文本不会出现在你的聊天栏上
 
 
 # 怎么用?
+
+![{5E99C5B5-504C-4c4e-9DCB-198EE50C835F}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/80049377-076f-49cc-acc2-eabb40a02a0a)
+
+点击+按钮可以创建一个新的匹配方案, 点击<和>按钮可以翻页, 点击-按钮将会删除当前显示的方案
+
+实例演示: 
+
+![{0D5797F1-23C9-46de-A077-0CEE4D3D38A2}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/753bc6ce-3a8e-42bc-ab86-05aedd68a26b)
+
+问句: "* 你好", 答句: "/ac 哎呀, 你好哟"
+开启删首尾空和删颜色代码, 和发送消息
+
+
+![{F3C97111-46E9-4c5f-84A0-4675F85082C1}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/0887b5ec-88c8-4d76-ac4e-771bb8a07326)
+
+很好啊, 成功发送出答句
+
+
+
+
 
