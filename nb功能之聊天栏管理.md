@@ -50,7 +50,24 @@
 
 很好啊, 成功发送出答句
 
+当然, 这个没有开启正则匹配, 开启[正则表达式](https://www.runoob.com/regexp/regexp-syntax.html)匹配可以更加灵活地匹配消息!
 
+我们再来一个, 这次我们使用[变量](https://github.com/SuperShadiao/hypixelhelper/wiki/%E5%A5%BD%E7%8E%A9%E7%9A%84%E5%8A%9F%E8%83%BD#%E5%8F%98%E9%87%8F%E6%9C%89%E4%BB%80%E4%B9%88%E7%94%A8)随机字符:
 
+![{1CF6315D-1030-45c3-B22B-67C604990D86}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/a422bd45-b27b-486f-ac54-4cf1a7d8dce7)
 
+问句: "\* 你第([\d]+)次触发了这个消息~", 答句: "/ac 我触发了%%group:1%%次这条消息! %%randomchar:7%%"
+除了过滤器都开启
+
+![{34EFA267-5E40-4120-9845-E50FC46260D0}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/3fb0c17e-031e-4b98-90e7-feb1281a087b)
+
+Nice, 又做到了! 显然易见, 正则表达式对于动态的聊天信息有很大作用! 因此大部分情况下都要用正则表达式 (如果仅匹配单一文本, 可以不开正则匹配)
+
+# 特殊变量
+
+前面你应该看到了, 小沙雕输入了一个变量叫%%group:X%%, 这是什么呢?
+
+%%group:X%%是聊天栏管理引入的一个特殊变量, 无法用于其他功能(例如autogg, autol, /hhf等), 它用来获取正则表达式第X个括号内代表的文本
+
+拿上一个举例, 我们设置了问句"\* 你第([\d]+)次触发了这个消息~", 其中"([\d]+)"是第一个括号 (也是唯一一个括号), 它代表聊天文本"* 你第13次触发了这个消息~"中的"13", 于是, 我们输入%%group:1%%, 他将会被替换成13
 
