@@ -71,3 +71,81 @@ Nice, 又做到了! 显然易见, 正则表达式对于动态的聊天信息有�
 
 拿上一个举例, 我们设置了问句"\* 你第([\d]+)次触发了这个消息~", 其中"([\d]+)"是第一个括号 (也是唯一一个括号), 它代表聊天文本"* 你第13次触发了这个消息~"中的"13", 于是, 我们输入%%group:1%%, 他将会被替换成13
 
+如果你还是不懂, 你可以[加群](https://hypixelhelper.pages.dev/qqg)问小沙雕!
+
+# 特殊聊天文本
+
+为了更加灵活地兼容该功能, 小沙雕将右下角的notification等其他东西也引入到了聊天栏管理内!
+
+## Notification
+
+匹配时仅需要在前面加上"notification:"字段即可
+![{D9A011D5-616E-4db3-9142-DE9E7FD4B07D}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/0fa3b151-2fd3-4137-b920-3b84d6ec34b8)
+![{3F5DA80D-81B2-40f5-AC63-CC4398545646}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/baeb85aa-4d4b-4c77-b67e-56eeff887b0d)
+
+## event:onLyricChange
+
+小沙雕弄的非常特殊的东西, 点歌台(/hhmusic)知道吧, 当音乐歌词改变一次时, 触发一次
+
+![{9856E300-999D-4031-AC16-C01A8759D426}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/02dbdfa6-1e8e-4e34-938a-6ec0b4cdffbf)
+
+/ac %%getcurrentmusiclyric%% 例如我正在播放琵琶行
+
+![{B0C4FEFD-9A82-46a4-AC3B-093A838562A0}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/144d0631-3efb-41a5-8ed3-4f24375ea891)
+
+# 小沙雕给的一些例子
+
+小沙雕在下面列出了一些好用的方案, 快谢谢沙雕!
+注: 使用正则=1, 删颜色空=2, 删首尾代码=3, 发送消息=4, 过滤器=5
+
+问句: "notification:无法获取玩家([\w]+)的UUID,留意是否NICK!", 答句: "/xsdsafepc [小沙雕] %%group:1%%是个拟壳, careful!"
+
+问句: "notification:(ID:[\w]+, FKDR为[\d\.]+, 等级为[\d]+, 请小心!)", 答句: "/xsdsafepc [小沙雕] %%group:1%%"
+
+启用1234
+
+功能: 起床战争检测到高kd玩家时自动发送消息到组队频道
+
+==================================
+
+问句: "(\[M?VI?P\+{0,2}\] ?)?([\w]+)钓到了(.+)！(.+)", 答句: "/ac gc! 把%%group:2%%的%%group:3%%抢过来送给隔壁的可莉炸:d%%delayedmessage:1:/fw%%"
+
+启用1234
+
+功能: 主大厅的自动Good Catch, 消息怎么改随你
+
+==================================
+
+问句: "床被破坏了 > (.队)的床(.*)(aaaaaa%%bwteammates:|%%){1}(.*)", 答句: "/xsdsafepc [小沙雕] 和蔼! 任何%%group:1%%终将绳之以法!"
+
+启用1234
+
+功能: 起床战争对面床被摧毁时自动嘲讽 (组队频道)
+
+==================================
+
+问句: "notification:. . ([\w]+)正在破坏你的床!", 答句: "/xsdsafepc [小沙雕] %%group:1%% inc"
+
+问句: "notification:. . ([\w]+) 仍然在破坏你的床! \(([\d]+)\.[\d]+m\)", 答句: "/xsdsafepc [小沙雕] %%group:1%%还在拆家! %%group:2%%m"
+
+启用1234
+
+功能: 如果敌人来拆床自动报inc (In Coming)
+
+==================================
+
+问句: "notification:..挖掘疲劳陷阱触发!", 答句: "/xsdsafepc [小沙雕] 我中了挖掘疲劳, 快来帮我!"
+
+启用1234
+
+功能: 触发挖掘疲劳陷阱时发送提示消息
+
+==================================
+
+问句: "notification:本局战绩 - 击杀: ([\d]+), 终杀: ([\d]+), 破床: ([\d]+)", 答句: "/xsdsafepc 小沙雕的狗使战绩%%delayedmessage:2700:/xsdsafepc 小沙雕的狗使战绩%%%%delayedmessage:3000:/xsdsafepc 击杀%%group:1%%人%%%%delayedmessage:3500:/xsdsafepc 最终击杀%%group:2%%人%%%%delayedmessage:4000:/xsdsafepc 拆掉%%group:3%%床%%%%delayedmessage:4500:/xsdsafepc 哎呀, 我太菜了, 我多练qwp%%"
+
+启用1234
+
+功能: 起床战争游戏结束时自动发出你的战绩
+
+==================================
