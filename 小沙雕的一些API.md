@@ -25,11 +25,10 @@
 
 参数说明: 
 > rewardcode就是上面的
-> claimindex为奖励序号, 范围为0~2, 上面图片中返回的数组为`[
-        "COMMON dust x10",
-        "COMMON PAINTBALL coins x6000",
-        "COMMON SKYWARS tokens x5000"
-    ]`
+> claimindex为奖励序号, 范围为0~2, 上面图片中返回的数组为
+
+`["COMMON dust x10", "COMMON PAINTBALL coins x6000", "COMMON SKYWARS tokens x5000"]`
+
 > auth就是上面提到的auth代码, 直接抄进去就行了
 
 假如我要领取skywars硬币, 那么claimindex的值就为2, 其他的dust为0, PAINTBALL为1
@@ -39,6 +38,7 @@
 `https://hypixelhelper.pages.dev/xsdwk/claimhypdailyreward?action=claim&rewardcode=333d1255&claimindex=2&auth=eyJ0b2tlbiI6Inl0TFFMQ0psLTFFWjFSSXEwTENUZnRuQ0x0RmZuRzRPcTBhOCIsImNvb2tpZXMiOiJfY3NyZj1UZThaZEZueHRzSlhVZUlRZk1aRGZmOEs7IFBhdGg9LzsiLCJhY3RpdmVhZCI6MX0=`
 
 直接访问之后
+
 ![image](https://github.com/user-attachments/assets/6cdb128e-dca4-458f-9be0-d1f021ccb146)
 ![image](https://github.com/user-attachments/assets/3d70da0e-3485-4bb5-a61b-650cf8594982)
 
