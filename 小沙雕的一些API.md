@@ -17,6 +17,55 @@
 
 ![image](https://github.com/user-attachments/assets/b567df78-4fa3-496d-86c8-f6054aebd951)
 
+`{`
+    `"msg": "成功啦",`
+    `"rewardcode": "333d1255",`
+    `"rawdata": {`
+        `"rewards": [`
+            `{`
+                `"amount": 10,`
+                `"rarity": "COMMON",`
+                `"reward": "dust"`
+            `},`
+            `{`
+                `"gameType": "PAINTBALL",`
+                `"amount": 6000,`
+                `"rarity": "COMMON",`
+                `"reward": "coins"`
+            `},`
+            `{`
+                `"gameType": "SKYWARS",`
+                `"amount": 5000,`
+                `"rarity": "COMMON",`
+                `"reward": "tokens"`
+            `}`
+        `],`
+        `"id": "333d1255",`
+        `"skippable": true,`
+        `"dailyStreak": {`
+            `"value": 1,`
+            `"score": 1,`
+            `"highScore": 52,`
+            `"keeps": true,`
+            `"token": true`
+        `},`
+        `"ad": {`
+            `"video": "yc7xiK4dnII",`
+            `"duration": 30,`
+            `"link": "https://store.hypixel.net/?utm_source=rewards-video&utm_medium=website&utm_content=yc7xiK4dnII&utm_campaign=Rewards",`
+            `"buttonText": "Visit the Store"`
+        `},`
+        `"activeAd": 1,`
+        `"playwire": false`
+    `},`
+    `"rewards": [`
+        `"COMMON dust x10",`
+        `"COMMON PAINTBALL coins x6000",`
+        `"COMMON SKYWARS tokens x5000"`
+    `],`
+    `"auth": "eyJ0b2tlbiI6Inl0TFFMQ0psLTFFWjFSSXEwTENUZnRuQ0x0RmZuRzRPcTBhOCIsImNvb2tpZXMiOiJfY3NyZj1UZThaZEZueHRzSlhVZUlRZk1aRGZmOEs7IFBhdGg9LzsiLCJhY3RpdmVhZCI6MX0="`
+`}`
+
 主要查看下面的"rewards"数组数据和"auth"代码
 
 接下来使用领取api
