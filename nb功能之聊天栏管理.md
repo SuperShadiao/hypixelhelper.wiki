@@ -99,7 +99,13 @@ Nice, 又做到了! 显然易见, 正则表达式对于动态的聊天信息有�
 ![image](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/b9726ff8-1b35-4845-94b7-f932a4255b9f)
 
 允许你直播间的弹幕被监听, 弹幕将被监听
-消息将以"bilibilidm:弹幕发送者:弹幕内容"传入, 具体可参考上面的图片
+
+消息将以"bilibilidm:弹幕发送者名字:弹幕内容"传入, 具体可参考上面的图片
+
+允许监听观众加入你的直播间
+
+消息将以"bilibilijoin:加入直播间的观众名字"
+
 若要开始监听你的直播间弹幕, 请[点击这里](https://github.com/SuperShadiao/hypixelhelper/wiki/B%E7%AB%99%E7%9B%B4%E6%92%AD%E9%97%B4%E5%BC%B9%E5%B9%95%E7%9B%91%E5%90%AC)
 
 # 小沙雕给的一些例子
