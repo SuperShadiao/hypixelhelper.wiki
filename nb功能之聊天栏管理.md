@@ -42,7 +42,7 @@
 
 ![{0D5797F1-23C9-46de-A077-0CEE4D3D38A2}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/753bc6ce-3a8e-42bc-ab86-05aedd68a26b)
 
-问句: "\* 你好", 答句: "/ac 哎呀, 你好哟"
+问句: "* 你好", 答句: "/ac 哎呀, 你好哟"
 开启删首尾空和删颜色代码, 和发送消息
 
 
@@ -56,7 +56,7 @@
 
 ![{1CF6315D-1030-45c3-B22B-67C604990D86}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/a422bd45-b27b-486f-ac54-4cf1a7d8dce7)
 
-问句: "\* 你第([\d]+)次触发了这个消息~", 答句: "/ac 我触发了%%group:1%%次这条消息! %%randomchar:7%%"
+问句: "\\\* 你第([\d]+)次触发了这个消息~", 答句: "/ac 我触发了%%group:1%%次这条消息! %%randomchar:7%%"
 除了过滤器都开启
 
 ![{34EFA267-5E40-4120-9845-E50FC46260D0}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/3fb0c17e-031e-4b98-90e7-feb1281a087b)
