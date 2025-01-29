@@ -42,7 +42,7 @@
 
 ![{0D5797F1-23C9-46de-A077-0CEE4D3D38A2}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/753bc6ce-3a8e-42bc-ab86-05aedd68a26b)
 
-问句: "* 你好", 答句: "/ac 哎呀, 你好哟"
+问句: "\* 你好", 答句: "/ac 哎呀, 你好哟"
 开启删首尾空和删颜色代码, 和发送消息
 
 
@@ -170,7 +170,7 @@ Nice, 又做到了! 显然易见, 正则表达式对于动态的聊天信息有�
 
 ==================================
 
-问句: "bilibilidm:(.*?):([^\.]*)", 答句: "/xsdsafepc [BLive] %%group:1%%: %%group:2%%"
+问句: "bilibilidm:(.*?):([^\.]\*)", 答句: "/xsdsafepc [BLive] %%group:1%%: %%group:2%%"
 
 启用1234
 
