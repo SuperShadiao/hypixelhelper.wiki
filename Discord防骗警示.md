@@ -73,6 +73,10 @@ Bot server **crashed** ^-^
 
 `https://hypìxel.net/` 注意! 此链接不是官网! 看到链接中有什么不对劲了嘛? "i"啊! 被替换成了第四声调的拼音"ì"
 
+![image](https://github.com/user-attachments/assets/dfbf455e-5299-415e-976e-01f9cbad3758)
+
+虚假支付页面, 该支付页面的域名应该是Tebex.io而不是hypìxel.net!!
+
 (注: 上述诈骗例子链接是真实存在的, 但是现在这些链接全部都似了)
 
 ### 如何预防
