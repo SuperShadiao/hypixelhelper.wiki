@@ -40,9 +40,66 @@ Discord是一个很好用的社交软件, 但与此同时因为不受国内管�
 ![image](https://github.com/user-attachments/assets/10bb93fb-b0e6-47df-a277-538b7c6946f8)
 
 可以看到邮箱已经被篡改:
+
 ![image](https://github.com/user-attachments/assets/559a42a4-7479-4bfa-bf30-496abc513891)
+
+此时不管你输入什么密码, 点击登录就告诉你 **"账号1582292482@qq.com不存在"**, 为什么呢, 因为人家已经将你的邮箱解绑, 并换成了骗子的邮箱然后进行倒卖, 此时邮箱"1582292482@qq.com"不再关联任何微软账号, 自然就会提示不存在!
 
 然后这个入还在装傻:
 
 ![image](https://github.com/user-attachments/assets/9a8dfb54-e339-40b7-8c42-9342c8b8a3b5)
 
+招笑骗子还在装~~~~~
+
+![image](https://github.com/user-attachments/assets/9e01d12e-e316-4b40-bf57-06db0ecf3d05)
+
+Bot server **crashed** ^-^
+
+![image](https://github.com/user-attachments/assets/44440b80-65b8-42a1-9e13-072fd2ff8a4d)
+---
+
+# 其他行骗方式
+
+既然讲到了诈骗, 也要顺便防一下其他的诈骗方式: 钓鱼链接 & 老鼠Mod!
+
+## 钓鱼链接
+### 什么是钓鱼链接
+
+骗子通过搭建假官方的高仿网站来诱导你输入邮箱和验证码. 因为网页页面与官方**极度相似**, 很多人因此放下戒心
+
+就例如我之前遇到的钓鱼链接: 
+
+`https://rewards-hypixel.net/` 注意! Hypixel官方的域名是"rewards.hypixel.net", 即**主域名**为"hypixel.net", 而例子中的点被替换成了杠, 导致其**主域名**为"rewards-hypixel.net"!
+
+`https://hypìxel.net/` 注意! 此链接不是官网! 看到链接中有什么不对劲了嘛? "i"啊! 被替换成了第四声调的拼音"ì"
+
+(注: 上述诈骗例子链接是真实存在的, 但是现在这些链接全部都似了)
+
+### 如何预防
+
+点链接前先仔细检查链接是否正确就行了. 然后听点劝, 如下图, Mircosoft Edge自动纠正你的链接
+
+![image](https://github.com/user-attachments/assets/590023f5-a922-4654-ab2f-51b20fb13812)
+
+## 老鼠模组
+### 什么是老鼠模组
+
+老鼠是一个称呼, 英文是RAT, 其又对应英文首字母"Remote Access Trojan (远程控制木马, 是病毒的一种)"
+
+### 如果使用了老鼠模组会发生什么
+
+当老鼠模组初始化时, 会执行恶意代码, 窃取你的微软账号配置文件, 读出其中Access Token登入Hypixel服务器. 由于此方法不会导致你的微软账号丢失, 但对方窃取了Token登入了服务器, 因此对方将开始勒索你钱财, 否则把你账号Skyblock能洗的都洗了, 然后当作黑卡飘ban
+
+部分盗号代码如图: 
+
+![image](https://github.com/user-attachments/assets/7c88fd9d-2670-4b69-9afa-011f011cdd6b)
+
+### 如何预防
+
+1. 不要乱下mod, 尤其是Discord, Youtube来的, 还有那些打着Skyblock Dupe名义的也都不要信
+2. 可以尝试一波小沙雕的Hypixel Helper Mod的微软账号管理, 文件防窃, Token防窃!
+
+---
+# 结语
+
+Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开https://store.hypixel.net输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
