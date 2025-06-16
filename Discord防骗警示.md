@@ -64,6 +64,11 @@ Discord是一个很好用的社交软件, 但与此同时因为不受国内管�
 Bot server **crashed** ^-^
 
 ![image](https://github.com/user-attachments/assets/44440b80-65b8-42a1-9e13-072fd2ff8a4d)
+
+Scammers cried cause get a fake email :(
+
+![image](https://github.com/user-attachments/assets/acf8b3fa-520b-404a-84bf-9de56db22f01)
+
 ---
 
 # 其他行骗方式
