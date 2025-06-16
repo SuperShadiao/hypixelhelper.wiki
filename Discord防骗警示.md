@@ -11,9 +11,15 @@ Discord是一个很好用的社交软件, 但与此同时因为不受国内管�
 
 `[55✫] [VIP] etn1: 翻译: 如果你想要Rank, 加Discord "fossfur", 他给了我一个免费的VIP!!`
 
+还有以组队要语音为由要加你Discord的:
+
+![image](https://github.com/user-attachments/assets/d948fe4c-89e4-453f-9629-ed74c8577a96)
+
 然后在你新加的用户或服务器中, 可能遇到这样的内容:
 
 ![image](https://github.com/user-attachments/assets/2e3e9b6e-62e4-4185-af3c-562defc9fbdd)
+
+![image](https://github.com/user-attachments/assets/f2b3ca0f-88fa-4a19-b725-9d545aee39cb)
 
 服务器要求你进行MC验证, 但是无不例外都是假的, 你输入任何内容都会提示出错, 例如类似这样的消息: 
 
