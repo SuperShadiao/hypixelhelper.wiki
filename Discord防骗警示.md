@@ -19,6 +19,8 @@ Discord是一个很好用的社交软件, 但与此同时因为不受国内管�
 
 然后在你新加的用户或服务器中, 可能遇到这样的内容:
 
+![2f2171973339af02d88f2cb4487d253f](https://github.com/user-attachments/assets/a9534ee7-394d-4c18-aec0-96e5f37d5541)
+
 ![image](https://github.com/user-attachments/assets/2e3e9b6e-62e4-4185-af3c-562defc9fbdd)
 
 ![image](https://github.com/user-attachments/assets/f2b3ca0f-88fa-4a19-b725-9d545aee39cb)
