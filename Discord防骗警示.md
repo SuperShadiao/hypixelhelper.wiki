@@ -123,4 +123,4 @@ Scammers cried cause get a fake email :(
 ---
 # 结语
 
-Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开https://store.hypixel.net输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
+Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开 https://store.hypixel.net 输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
