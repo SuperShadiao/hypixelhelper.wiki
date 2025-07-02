@@ -117,6 +117,8 @@ Scammers cried cause get a fake email :(
 
 1. 不要乱下mod, 尤其是Discord, Youtube来的, 还有那些打着Skyblock Dupe名义的也都不要信
 2. 可以尝试一波小沙雕的Hypixel Helper Mod的微软账号管理, 文件防窃, Token防窃!
+![image](https://github.com/user-attachments/assets/ecbd596f-6646-41d6-b9b9-21038f6752fb)
+
 
 ---
 # 结语
