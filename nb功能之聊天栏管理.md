@@ -146,7 +146,7 @@ Nice, 又做到了! 显然易见, 正则表达式对于动态的聊天信息有�
 
 问句: "notification:. . ([\w]+)正在破坏你的床!", 答句: "/xsdsafepc [小沙雕] %%group:1%% inc"
 
-问句: "notification:. . ([\w]+) 仍然在破坏你的床! \(([\d]+)\.[\d]+m\)", 答句: "/xsdsafepc [小沙雕] %%group:1%%还在拆家! %%group:2%%m"
+问句: "notification:. . ([\w]+) 仍然在破坏你的床! \\(([\d]+)\.[\d]+m\\)", 答句: "/xsdsafepc [小沙雕] %%group:1%%还在拆家! %%group:2%%m"
 
 启用1234
 
