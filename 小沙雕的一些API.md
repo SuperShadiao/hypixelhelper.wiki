@@ -1,7 +1,7 @@
 # 关于这些api
 
 这些是小沙雕亲手打滑 (划掉) 做的api工具, 方便使用
-**注: 如果你家是移动网络且访问hypixelhelper.pages.dev出现connection reset错误, 尝试替换成xiaoshadiao.yqloss.net再试**
+**注: 如果你家是移动网络且访问hypixelhelper.pages.dev出现connection reset错误, 尝试替换成xiaoshadiao.yqloss.net或者xiaoshadiao.club再试**
 
 ## Hypixel每日奖励领取
 
