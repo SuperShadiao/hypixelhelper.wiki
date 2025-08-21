@@ -124,3 +124,29 @@ Scammers cried cause get a fake email :(
 # 结语
 
 Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开 https://store.hypixel.net 输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
+
+---
+# 展览馆
+
+## 场景1
+
+![image](https://github.com/user-attachments/assets/62ced125-243e-4369-ad25-c5b0572ad501)
+
+![image](https://github.com/user-attachments/assets/159a9c19-d425-464f-af12-fdab22e86d60)
+
+![image](https://github.com/user-attachments/assets/135cbb18-0853-4021-a4c4-5559d0525485)
+
+![image](https://github.com/user-attachments/assets/c5a03efd-c94d-4163-be00-2ae1a44d89c1)
+
+![image](https://github.com/user-attachments/assets/33aca779-215e-4474-a898-ade782725349)
+
+![image](https://github.com/user-attachments/assets/98571b6f-7b12-4eb3-bb39-d342c347311c)
+
+![image](https://github.com/user-attachments/assets/1145d579-6816-465d-b016-6ea64fb4bec9)
+
+![b6faa8828d5eeb37034790f51711ad99_720](https://github.com/user-attachments/assets/3b60bb06-1b5e-4df5-98be-9deabda02b90)
+
+![image](https://github.com/user-attachments/assets/9eea0dca-6fd4-45b8-bd40-7199d811a2c7)
+
+![image](https://github.com/user-attachments/assets/261b339c-cd62-42e2-a5da-52b24f9c67fa)
+
