@@ -2,6 +2,7 @@
 [点击这里](https://xiaoshadiao.club/qqg)反馈
 # 如何反馈?
 请确保你当前是最新版本的Hypixel Helper Mod, 若是的话可继续反馈, 小沙雕不受理非最新版本的mod bug反馈
+
 你需要正确的反馈bug, 否则会增大bug修复的难度
 
 错误示范:
