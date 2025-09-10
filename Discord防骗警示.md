@@ -127,7 +127,7 @@ Scammers cried cause get a fake email :(
 Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开 https://store.hypixel.net 输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
 
 ---
-# 展览馆 (以下展示的邮箱均为1582292482@qq.com)
+# 展览馆 (以下展示的邮箱均为测试邮箱)
 
 ## 场景1
 
