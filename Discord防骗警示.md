@@ -151,6 +151,16 @@ Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏�
 
 ![image](https://github.com/user-attachments/assets/261b339c-cd62-42e2-a5da-52b24f9c67fa)
 
+## 场景2 (Skill issue来的并邀请我加入已经加过的服务器。)
+
+<img width="527" height="302" alt="image" src="https://github.com/user-attachments/assets/b8371a03-1bc7-4e36-b550-27404e0b3cc8" />
+<br>
+<img width="648" height="330" alt="image" src="https://github.com/user-attachments/assets/62728efd-f4fb-45cf-bb79-0bc1ea3f40f1" />
+<br>
+<img width="723" height="754" alt="image" src="https://github.com/user-attachments/assets/3f708aef-f9d9-45df-8e1e-e0fb3f5bf468" />
+
+---
+注意: 骗子的诈骗系统可能发生更新, 若提交真实存在的微软账号, Bot登录后会先检查Xbox, 判断是否拥有Minecraft, 若没有则直接*忽略*, 若拥有*才会*开始修改绑定邮箱和密码
 ---
 
 更多场景示例等待更新...
