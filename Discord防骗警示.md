@@ -153,9 +153,11 @@ Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏�
 
 ## 场景2 (Skill issue来的并邀请我加入已经加过的服务器。)
 
-<img width="527" height="302" alt="image" src="https://github.com/user-attachments/assets/b8371a03-1bc7-4e36-b550-27404e0b3cc8" />
+<img width="528" height="143" alt="image" src="https://github.com/user-attachments/assets/75d860bd-a2a4-43cc-96e1-ad2bb8d6d922" />
 <br>
-<img width="648" height="330" alt="image" src="https://github.com/user-attachments/assets/62728efd-f4fb-45cf-bb79-0bc1ea3f40f1" />
+<img width="446" height="143" alt="image" src="https://github.com/user-attachments/assets/8cfa4243-3f1e-4ca6-a2f2-dd4f2f98b3e9" />
+<br>
+<img width="526" height="61" alt="image" src="https://github.com/user-attachments/assets/19e65feb-b925-4a88-8920-659e3ada453a" />
 <br>
 <img width="723" height="754" alt="image" src="https://github.com/user-attachments/assets/3f708aef-f9d9-45df-8e1e-e0fb3f5bf468" />
 
