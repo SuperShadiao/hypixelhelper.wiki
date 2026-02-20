@@ -93,6 +93,12 @@ Nice, 又做到了! 显然易见, 正则表达式对于动态的聊天信息有�
 
 ![{B0C4FEFD-9A82-46a4-AC3B-093A838562A0}](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/144d0631-3efb-41a5-8ed3-4f24375ea891)
 
+## event:musicEvent
+
+当音乐开始播放时, 一个event:musicEvent:start消息会传入进匹配
+
+当音乐结束播放时, 一个event:musicEvent:end消息会传入进匹配
+
 # B站直播间弹幕监听
 
 ![811617cf9945b68dee493b2781d7bb09](https://github.com/SuperShadiao/hypixelhelper/assets/61408108/7faf602d-ef50-46b6-ada9-e2c9bfe41524)
