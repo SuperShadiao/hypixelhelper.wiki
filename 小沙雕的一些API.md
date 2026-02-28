@@ -1,17 +1,17 @@
 # 关于这些api
 
 这些是小沙雕亲手打滑 (划掉) 做的api工具, 方便使用
-**注: 如果你家是移动网络且访问hypixelhelper.pages.dev出现connection reset错误, 尝试将域名替换成xiaoshadiao.yqloss.net或者xiaoshadiao.club再试**
+**注: 如果访问xiaoshadiao.club出现connection reset错误, 尝试将域名替换成xiaoshadiao.yqloss.net或者hypixelhelper.pages.dev再试**
 
 ## Hypixel每日奖励领取
 
-`https://hypixelhelper.pages.dev/xsdwk/claimhypdailyreward?action=get&rewardcode=奖励代码`
+`https://xiaoshadiao.club/xsdwk/claimhypdailyreward?action=get&rewardcode=奖励代码`
 
 奖励代码是啥?? 就是...
 
 ![image](https://github.com/user-attachments/assets/6a7dd79b-f1b6-49ef-b75e-f1fe1b54dce0)
 
-链接后面的333d1255就是奖励代码, 即`https://hypixelhelper.pages.dev/xsdwk/claimhypdailyreward?action=get&rewardcode=333d1255`
+链接后面的333d1255就是奖励代码, 即`https://xiaoshadiao.club/xsdwk/claimhypdailyreward?action=get&rewardcode=333d1255`
 
 上面链接的返回示例
 
@@ -21,7 +21,7 @@
 
 接下来使用领取api
 
-`https://hypixelhelper.pages.dev/xsdwk/claimhypdailyreward?action=claim&rewardcode=奖励代码&claimindex=奖励序号&auth=验证代码`
+`https://xiaoshadiao.club/xsdwk/claimhypdailyreward?action=claim&rewardcode=奖励代码&claimindex=奖励序号&auth=验证代码`
 
 参数说明: 
 > rewardcode就是上面的
@@ -35,7 +35,7 @@
 
 那么凑合出来的链接应该是...
 
-`https://hypixelhelper.pages.dev/xsdwk/claimhypdailyreward?action=claim&rewardcode=333d1255&claimindex=2&auth=eyJ0b2tlbiI6Inl0TFFMQ0psLTFFWjFSSXEwTENUZnRuQ0x0RmZuRzRPcTBhOCIsImNvb2tpZXMiOiJfY3NyZj1UZThaZEZueHRzSlhVZUlRZk1aRGZmOEs7IFBhdGg9LzsiLCJhY3RpdmVhZCI6MX0=`
+`https://xiaoshadiao.club/xsdwk/claimhypdailyreward?action=claim&rewardcode=333d1255&claimindex=2&auth=eyJ0b2tlbiI6Inl0TFFMQ0psLTFFWjFSSXEwTENUZnRuQ0x0RmZuRzRPcTBhOCIsImNvb2tpZXMiOiJfY3NyZj1UZThaZEZueHRzSlhVZUlRZk1aRGZmOEs7IFBhdGg9LzsiLCJhY3RpdmVhZCI6MX0=`
 
 直接访问之后
 
