@@ -122,7 +122,50 @@ Scammers cried cause get a fake email :(
 
 ![image](https://github.com/user-attachments/assets/ecbd596f-6646-41d6-b9b9-21038f6752fb)
 
-## 老鼠文件案例: EnchSolver-2.1.7 1.21.11.jar (Frvdy从Youtube下载的模组, 安装导致AccessToken被盗, Skyblock存档损失5b coins)
+---
+# 结语
+
+Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开 https://store.hypixel.net 输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
+
+不过, 如果你不确定一个Mod是否携带老鼠, 你可以来找小沙雕分析这个Mod :>
+
+---
+# 展览馆 (以下展示的邮箱均为测试邮箱)
+
+## 场景1
+
+![image](https://github.com/user-attachments/assets/62ced125-243e-4369-ad25-c5b0572ad501)
+
+![image](https://github.com/user-attachments/assets/159a9c19-d425-464f-af12-fdab22e86d60)
+
+![image](https://github.com/user-attachments/assets/135cbb18-0853-4021-a4c4-5559d0525485)
+
+![image](https://github.com/user-attachments/assets/c5a03efd-c94d-4163-be00-2ae1a44d89c1)
+
+![image](https://github.com/user-attachments/assets/33aca779-215e-4474-a898-ade782725349)
+
+![image](https://github.com/user-attachments/assets/98571b6f-7b12-4eb3-bb39-d342c347311c)
+
+![image](https://github.com/user-attachments/assets/1145d579-6816-465d-b016-6ea64fb4bec9)
+
+![b6faa8828d5eeb37034790f51711ad99_720](https://github.com/user-attachments/assets/3b60bb06-1b5e-4df5-98be-9deabda02b90)
+
+![image](https://github.com/user-attachments/assets/9eea0dca-6fd4-45b8-bd40-7199d811a2c7)
+
+![image](https://github.com/user-attachments/assets/261b339c-cd62-42e2-a5da-52b24f9c67fa)
+
+## 场景2 (Skill issue来的并邀请我加入已经加过的服务器。)
+
+<img width="528" height="143" alt="image" src="https://github.com/user-attachments/assets/75d860bd-a2a4-43cc-96e1-ad2bb8d6d922" />
+<br>
+<img width="446" height="143" alt="image" src="https://github.com/user-attachments/assets/8cfa4243-3f1e-4ca6-a2f2-dd4f2f98b3e9" />
+<br>
+<img width="526" height="61" alt="image" src="https://github.com/user-attachments/assets/19e65feb-b925-4a88-8920-659e3ada453a" />
+<br>
+<img width="723" height="754" alt="image" src="https://github.com/user-attachments/assets/3f708aef-f9d9-45df-8e1e-e0fb3f5bf468" />
+
+## 场景3 - 老鼠文件案例: 
+### EnchSolver-2.1.7 1.21.11.jar (Frvdy从某个国外网盘下载的模组, 安装后导致AccessToken被盗, Skyblock存档损失5b coins)
 
 <img width="250" height="244" alt="image" src="https://github.com/user-attachments/assets/be527a5b-661d-4e9c-8c02-e8f726d2b0b2" />
 <img width="300" height="333" alt="image" src="https://github.com/user-attachments/assets/f88a7675-940c-45d6-b8a3-e9c54267c84b" />
@@ -167,48 +210,6 @@ Content-Type: application/octet-stream
 ```
 
 **虽然我拿到的文件大多都是这种套路: 发出来Mod, 结果发现类文件没几个, 反编译一看还是接近1MB的一大坨代码, 不知道拿一个控制流混淆器混了多少遍 (说实话能这样子不考虑效率的混淆一万遍已经够抽象了)**
-
----
-# 结语
-
-Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开 https://store.hypixel.net 输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
-
-不过, 如果你不确定一个Mod是否携带老鼠, 你可以来找小沙雕分析这个Mod :>
-
----
-# 展览馆 (以下展示的邮箱均为测试邮箱)
-
-## 场景1
-
-![image](https://github.com/user-attachments/assets/62ced125-243e-4369-ad25-c5b0572ad501)
-
-![image](https://github.com/user-attachments/assets/159a9c19-d425-464f-af12-fdab22e86d60)
-
-![image](https://github.com/user-attachments/assets/135cbb18-0853-4021-a4c4-5559d0525485)
-
-![image](https://github.com/user-attachments/assets/c5a03efd-c94d-4163-be00-2ae1a44d89c1)
-
-![image](https://github.com/user-attachments/assets/33aca779-215e-4474-a898-ade782725349)
-
-![image](https://github.com/user-attachments/assets/98571b6f-7b12-4eb3-bb39-d342c347311c)
-
-![image](https://github.com/user-attachments/assets/1145d579-6816-465d-b016-6ea64fb4bec9)
-
-![b6faa8828d5eeb37034790f51711ad99_720](https://github.com/user-attachments/assets/3b60bb06-1b5e-4df5-98be-9deabda02b90)
-
-![image](https://github.com/user-attachments/assets/9eea0dca-6fd4-45b8-bd40-7199d811a2c7)
-
-![image](https://github.com/user-attachments/assets/261b339c-cd62-42e2-a5da-52b24f9c67fa)
-
-## 场景2 (Skill issue来的并邀请我加入已经加过的服务器。)
-
-<img width="528" height="143" alt="image" src="https://github.com/user-attachments/assets/75d860bd-a2a4-43cc-96e1-ad2bb8d6d922" />
-<br>
-<img width="446" height="143" alt="image" src="https://github.com/user-attachments/assets/8cfa4243-3f1e-4ca6-a2f2-dd4f2f98b3e9" />
-<br>
-<img width="526" height="61" alt="image" src="https://github.com/user-attachments/assets/19e65feb-b925-4a88-8920-659e3ada453a" />
-<br>
-<img width="723" height="754" alt="image" src="https://github.com/user-attachments/assets/3f708aef-f9d9-45df-8e1e-e0fb3f5bf468" />
 
 ---
 注意: 骗子的诈骗系统可能发生更新, 若提交真实存在的微软账号, Bot登录后会先检查Xbox, 判断是否拥有Minecraft, 若没有则直接*忽略*, 若拥有*才会*开始修改绑定邮箱和密码
