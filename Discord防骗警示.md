@@ -118,13 +118,62 @@ Scammers cried cause get a fake email :(
 1. 不要乱下mod, 尤其是Discord, Youtube来的, 还有那些打着Skyblock Dupe名义的也都不要信
 2. 如果要在Github下载Mod, 请务必确认是在**官方**的仓库下载! 如果是盗版或非官方仓库, 需要谨慎甄别, 防止Mod里藏东西
 3. 可以尝试一波小沙雕的Hypixel Helper Mod的微软账号管理, 文件防窃, Token防窃!
+4. 一个对于那些不会反编译的人来说比较好的鉴别方法: 如果下载的Mod声称有很多功能, 比如自动XXX, 自动YYY等, 但实际上Jar Mod文件只有几十KB, 那不用想了, 100%诈骗, 如果文件是100~150KB, 你可以用压缩软件打开Jar Mod文件 (例如Bandizip, 7Zip, WinRAR等), 搜索里面的所有后缀为.class的文件, 如果出现类似Hvpmppwwafnovstlndkezaunfjajr.class等无意义class文件, 并且搜索结果的.class文件很少, 根本与模组宣称的功能不对应, 同时这些无意义的class文件大于250KB (通常被脑瘫诈骗者拿一个混淆器混了一万遍控制流, 疯狂到已经不考虑性能的那种), 那么有很大概率是诈骗
+
 ![image](https://github.com/user-attachments/assets/ecbd596f-6646-41d6-b9b9-21038f6752fb)
 
+## 老鼠文件案例: EnchSolver-2.1.7 1.21.11.jar (Frvdy从Youtube下载的模组, 安装导致AccessToken被盗, Skyblock存档损失5b coins)
+
+<img width="250" height="244" alt="image" src="https://github.com/user-attachments/assets/be527a5b-661d-4e9c-8c02-e8f726d2b0b2" />
+<img width="300" height="333" alt="image" src="https://github.com/user-attachments/assets/f88a7675-940c-45d6-b8a3-e9c54267c84b" />
+<img width="242" height="323" alt="image" src="https://github.com/user-attachments/assets/a3ac3098-b838-45c5-9330-a8f32b1068f0" />
+<img width="395" height="254" alt="image" src="https://github.com/user-attachments/assets/e73f0673-dbb1-4cb1-9b8c-0d2c8165d482" />
+
+首先, 小沙雕跟MixinNecron分析该文件后得出结论: 该模组仅有一个功能
+
+<img width="1920" height="1032" alt="53f9c621c629927228e5346462d43ffd" src="https://github.com/user-attachments/assets/ee92804f-946a-48c9-b395-b47db830ed53" />
+
+然后我们使用平民方法查看jar文件
+
+<img width="806" height="593" alt="image" src="https://github.com/user-attachments/assets/5a727123-a7ee-4e3c-a0e9-e5d890551491" />
+
+进一步使用反编译器和一点小工具研究该无意义class文件:
+
+<img width="806" height="593" alt="image" src="https://github.com/user-attachments/assets/22745d84-c7f4-48c0-bfe7-b967d22e31dd" />
+
+<img width="991" height="733" alt="image" src="https://github.com/user-attachments/assets/70c23e96-f869-4df7-b63e-2aa923ef5933" />
+
+仔细研究之后得出该文件大致流程:
+
+```plaintext
+老鼠向骗子服务器IP发送POST请求
+
+请求头
+
+Content-Type: multipart/form-data; boundary=19cec872807
+User-Agent: 3IRMN$^nrE<%_t;F*v*?DsM>3:_RB;@Rg+}c0s/e\fdg*!U="XaP)#cW">-O$oK,`^W_)hm]'v==S[nag1w`-YgG1Rc>$yhdY;"o>uY3RX&Tfud#`~3nPy9wUUA^6^|9
+asdf: bazaar-cleaner-1.0.4.jar
+Api-Key: ab72544f51e14cf3a481be6b46343c2f
+
+负载为
+
+--19cec872807
+Content-Disposition: form-data; name="file"; filename="䷡䅏䷋⛓䷢➿䷛䷑☴䷨❦䷊"
+Content-Type: application/octet-stream
+
+<文件体, 是一个ZIP文件>
+
+其中19cec872807是当前电脑毫秒时间戳的十六进制，filename理论上任意。
+```
+
+**虽然我拿到的文件大多都是这种套路: 发出来Mod, 结果发现类文件没几个, 反编译一看还是接近1MB的一大坨代码, 不知道拿一个控制流混淆器混了多少遍 (说实话能这样子不考虑效率的混淆一万遍已经够抽象了)**
 
 ---
 # 结语
 
 Hypixel顶多向你要MC用户名, 但绝对不会找你要**邮箱**这种敏感信息! 即便是要送Rank, 应该让对方打开 https://store.hypixel.net 输入你的用户名来送, 或者让对方直接在游戏中使用/gift指令!
+
+不过, 如果你不确定一个Mod是否携带老鼠, 你可以来找小沙雕分析这个Mod :>
 
 ---
 # 展览馆 (以下展示的邮箱均为测试邮箱)
