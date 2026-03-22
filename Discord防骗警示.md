@@ -127,11 +127,11 @@ Scammers cried cause get a fake email :(
 <img width="250" height="244" alt="image" src="https://github.com/user-attachments/assets/be527a5b-661d-4e9c-8c02-e8f726d2b0b2" />
 <img width="300" height="333" alt="image" src="https://github.com/user-attachments/assets/f88a7675-940c-45d6-b8a3-e9c54267c84b" />
 <img width="242" height="323" alt="image" src="https://github.com/user-attachments/assets/a3ac3098-b838-45c5-9330-a8f32b1068f0" />
-<img width="395" height="254" alt="image" src="https://github.com/user-attachments/assets/e73f0673-dbb1-4cb1-9b8c-0d2c8165d482" />
+<img width="360" height="230" alt="image" src="https://github.com/user-attachments/assets/e73f0673-dbb1-4cb1-9b8c-0d2c8165d482" />
 
-首先, 小沙雕跟MixinNecron分析该文件后得出结论: 该模组仅有一个功能
+首先, 小沙雕跟MixinNecron分析该文件后得出结论: 该模组有且仅有一个功能
 
-<img width="1920" height="1032" alt="53f9c621c629927228e5346462d43ffd" src="https://github.com/user-attachments/assets/ee92804f-946a-48c9-b395-b47db830ed53" />
+<img width="960" height="540" alt="53f9c621c629927228e5346462d43ffd" src="https://github.com/user-attachments/assets/ee92804f-946a-48c9-b395-b47db830ed53" />
 
 然后我们使用平民方法查看jar文件
 
